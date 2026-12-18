@@ -399,7 +399,11 @@
 
     .text-link:hover { text-decoration: underline; }
 
-    .project-card .badge { color: var(--muted); background: rgba(127, 127, 127, 0.1); }
+    .upcoming .badge { color: #9a5b00; background: rgba(240, 161, 58, 0.14); }
+
+    @media (prefers-color-scheme: dark) {
+      .upcoming .badge { color: #ffc46b; background: rgba(240, 161, 58, 0.16); }
+    }
 
     .principles {
       display: grid;
@@ -516,7 +520,7 @@
       </a>
       <nav class="nav" aria-label="Основная навигация">
         <a href="#apps">Приложения</a>
-        <a href="#projects">Проекты</a>
+        <a href="#projects">Скоро</a>
         <a href="#approach">Подход</a>
         <a href="#contact">Контакты</a>
       </nav>
@@ -609,18 +613,18 @@
 
       <section class="section" id="projects" aria-labelledby="projects-title">
         <div class="section-head">
-          <h2 id="projects-title">Пет-проекты</h2>
-          <p class="section-intro">То, что делаю для себя и для проверки идей.</p>
+          <h2 id="projects-title">Скоро в RuStore</h2>
+          <p class="section-intro">Эти приложения готовятся к публикации в RuStore.</p>
         </div>
 
         <div class="grid">
-          <article class="card project-card">
+          <article class="card upcoming">
             <div class="app-top">
               <div class="app-title">
                 <span class="app-icon icon-rsya" aria-hidden="true">Р</span>
                 <h3>Вся РСЯ</h3>
               </div>
-              <span class="badge badge-muted">Пет-проект</span>
+              <span class="badge">Скоро в RuStore</span>
             </div>
             <p>Неофициальный Android-клиент статистики РСЯ: обзор доходов, отчёты, графики и виджет на главный экран.</p>
             <div class="tags">
@@ -630,13 +634,13 @@
             </div>
           </article>
 
-          <article class="card project-card">
+          <article class="card upcoming">
             <div class="app-top">
               <div class="app-title">
                 <span class="app-icon icon-qa" aria-hidden="true">Q</span>
                 <h3>QA full собес</h3>
               </div>
-              <span class="badge badge-muted">Пет-проект</span>
+              <span class="badge">Скоро в RuStore</span>
             </div>
             <p>Карточки для подготовки к собеседованию QA: теория, тест-дизайн, API, SQL, логи и вопросы по автоматизации.</p>
             <div class="tags">
