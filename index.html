@@ -7,10 +7,10 @@
   <meta name="theme-color" content="#f4f7f5" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#09110f" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23635bff'/%3E%3Cstop offset='1' stop-color='%2314b8a6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-size='24' font-weight='700' fill='white' text-anchor='middle'%3EAH%3C/text%3E%3C/svg%3E">
-  <meta name="description" content="Android-приложения Ali Handro: напоминания, здоровье и полезные инструменты. Без лишних аккаунтов и облачной зависимости.">
-  <meta property="og:title" content="Ali Handro — Android-приложения">
-  <meta property="og:description" content="Небольшие приложения, которые помогают не забывать важное.">
-  <title>Ali Handro — Android-приложения</title>
+  <meta name="description" content="Android-приложения Ali Handro: «Аптечка», «Кардиодневник», «Мои дела», «Проводник. Мои файлы», «Вся РСЯ» и подготовка к собеседованию QA. Данные — на устройстве.">
+  <meta property="og:title" content="Ali Handro — Android-приложения для здоровья, дел и файлов">
+  <meta property="og:description" content="Шесть Android-приложений: напоминания о лекарствах, дневник давления, сроки документов, файловый менеджер, статистика РСЯ и подготовка к собеседованию QA.">
+  <title>Ali Handro — Android-приложения для здоровья, дел и файлов</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -333,6 +333,7 @@
     .icon-moi { background: linear-gradient(135deg, #7b6af4, #5741d6); }
     .icon-rsya { background: linear-gradient(135deg, #2979ee, #1748ad); }
     .icon-qa { background: linear-gradient(135deg, #ef9b32, #bd6810); }
+    .icon-provodnik { background: linear-gradient(135deg, #7b5cf6, #4f46e5 48%, #14b8a6); }
 
     .card h3 {
       margin: 0;
@@ -503,6 +504,11 @@
       .contact-actions .button { flex: 1 1 auto; }
     }
 
+    @media (max-width: 700px) {
+      .app-top { flex-wrap: wrap; }
+      .badge { margin-left: auto; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
@@ -531,21 +537,23 @@
     <div class="wrap">
       <section class="hero" aria-labelledby="hero-title">
         <div class="eyebrow">Android · RuStore</div>
-        <h1 id="hero-title">Приложения, которые помогают не забывать важное</h1>
+        <h1 id="hero-title">Приложения, которые держат важное под рукой</h1>
         <p class="lead">
-          Небольшие Android-приложения для здоровья, документов и повседневных задач.
-          Данные — на устройстве, без лишних аккаунтов и облачной зависимости.
+          Шесть Android-приложений для повседневных задач: напоминания о лекарствах,
+          дневник давления, сроки документов, порядок в файлах, подготовка к собеседованию QA
+          и статистика доходов РСЯ. Записи, настройки и файлы остаются на устройстве,
+          а большинству приложений не нужен аккаунт.
         </p>
         <div class="hero-actions">
           <a class="button button-primary" href="#apps">Смотреть приложения</a>
-          <a class="button button-ghost" href="mailto:softpuff@ya.ru">Написать разработчику</a>
+          <a class="button button-ghost" href="#projects">Что готовится в RuStore</a>
         </div>
       </section>
 
       <section class="section" id="apps" aria-labelledby="apps-title">
         <div class="section-head">
           <h2 id="apps-title">Приложения в RuStore</h2>
-          <p class="section-intro">Три приложения, которые уже можно установить.</p>
+          <p class="section-intro">Уже можно установить: «Аптечка», «Кардиодневник» и «Мои дела» — все три доступны в RuStore.</p>
         </div>
 
         <div class="grid">
@@ -557,11 +565,12 @@
               </div>
               <span class="badge">В RuStore</span>
             </div>
-            <p>Напоминания о приёме лекарств и контроль сроков годности. Расписание, остатки, история приёмов и уведомления.</p>
+            <p>Напоминания о приёме лекарств с точными уведомлениями и кнопками «Принял», «Отложить 10 мин» и «Пропустил». Профили членов семьи, фото упаковки, учёт остатка и срока годности, дневник здоровья с давлением, пульсом, сахаром и весом, а также PDF-отчёт для врача.</p>
             <div class="tags">
-              <span class="tag">Здоровье</span>
-              <span class="tag">Напоминания</span>
-              <span class="tag">Офлайн</span>
+              <span class="tag">Профили семьи</span>
+              <span class="tag">Фото упаковки</span>
+              <span class="tag">Учёт остатка</span>
+              <span class="tag">PDF-отчёт врачу</span>
             </div>
             <div class="card-actions">
               <a class="text-link" href="https://www.rustore.ru/catalog/app/ru.aptechka.reminders" target="_blank" rel="noopener">Открыть в RuStore ↗</a>
@@ -577,11 +586,12 @@
               </div>
               <span class="badge">В RuStore</span>
             </div>
-            <p>Дневник давления и пульса: история измерений, статистика, напоминания и отчёт для врача.</p>
+            <p>Дневник давления и пульса для себя и родственников: отдельные профили, измерения с датой и временем, история за 7, 30 и 90 дней. Статистика показывает средние значения, утро и вечер, минимум и максимум, пульсовое давление и график, а PDF-отчёт можно сразу отправить врачу. Есть напоминания утром и вечером и резервная копия в JSON.</p>
             <div class="tags">
-              <span class="tag">Здоровье</span>
-              <span class="tag">Дневник</span>
-              <span class="tag">Статистика</span>
+              <span class="tag">Профили родственников</span>
+              <span class="tag">Давление и пульс</span>
+              <span class="tag">7 / 30 / 90 дней</span>
+              <span class="tag">PDF-отчёт врачу</span>
             </div>
             <div class="card-actions">
               <a class="text-link" href="https://www.rustore.ru/catalog/app/ru.cardiodnevnik.app" target="_blank" rel="noopener">Открыть в RuStore ↗</a>
@@ -597,11 +607,12 @@
               </div>
               <span class="badge">В RuStore</span>
             </div>
-            <p>Сроки документов, подписок, гарантий и лекарств в одном месте. Профили, категории, виджет и резервная копия.</p>
+            <p>Сроки, которые нельзя пропустить: 15 шаблонов для документов, гарантий, подписок, лекарств и других дат. Профили семьи, свои категории, до 10 фото документа или чека на один срок, календарь на месяц и виджет «Ближайшие сроки». Напоминания приходят с действиями «Выполнено» и «Отложить», а резервная копия экспортируется и импортируется в JSON.</p>
             <div class="tags">
-              <span class="tag">Продуктивность</span>
-              <span class="tag">Сроки</span>
-              <span class="tag">Напоминания</span>
+              <span class="tag">15 шаблонов</span>
+              <span class="tag">До 10 фото чека</span>
+              <span class="tag">Виджет и календарь</span>
+              <span class="tag">JSON-бэкап</span>
             </div>
             <div class="card-actions">
               <a class="text-link" href="https://www.rustore.ru/catalog/app/ru.sroki.app" target="_blank" rel="noopener">Открыть в RuStore ↗</a>
@@ -614,10 +625,30 @@
       <section class="section" id="projects" aria-labelledby="projects-title">
         <div class="section-head">
           <h2 id="projects-title">Скоро в RuStore</h2>
-          <p class="section-intro">Эти приложения готовятся к публикации в RuStore.</p>
+          <p class="section-intro">Готовятся к публикации в RuStore. Вот что в них уже работает.</p>
         </div>
 
         <div class="grid">
+          <article class="card upcoming">
+            <div class="app-top">
+              <div class="app-title">
+                <span class="app-icon icon-provodnik" aria-hidden="true">П</span>
+                <h3>Проводник. Мои файлы</h3>
+              </div>
+              <span class="badge">Скоро в RuStore</span>
+            </div>
+            <p>Файловый менеджер для памяти устройства и SD-карты: список и сетка, избранное, корзина на 30 дней, поиск по имени, «Карман» для переноса файлов и ярлыки папок на рабочем столе. Встроенный просмотрщик открывает изображения, текст, PDF, видео и аудио, а архивы ZIP, TAR, GZ, BZ2, XZ, 7z и RAR можно распаковать на месте. Есть анализ хранилища с поиском дубликатов и старых файлов, «Порядок в Загрузках», вкладка с установленными приложениями и APK-файлами, а также «Мост по Wi-Fi» для передачи файлов с компьютера через браузер.</p>
+            <div class="tags">
+              <span class="tag">Корзина 30 дней</span>
+              <span class="tag">Поиск по имени</span>
+              <span class="tag">Архивы и просмотрщик</span>
+              <span class="tag">Мост по Wi-Fi</span>
+            </div>
+            <div class="card-actions">
+              <a class="text-link" href="/privacy/provodnik-moi-faily.html">Политика</a>
+            </div>
+          </article>
+
           <article class="card upcoming">
             <div class="app-top">
               <div class="app-title">
@@ -626,11 +657,12 @@
               </div>
               <span class="badge">Скоро в RuStore</span>
             </div>
-            <p>Неофициальный Android-клиент статистики РСЯ: обзор доходов, отчёты, графики и виджет на главный экран.</p>
+            <p>Неофициальный клиент статистики РСЯ: подключение аккаунта через OAuth, демо-режим до входа и кэш отчётов, чтобы цифры открывались без сети. Доход, показы, клики, запросы, eCPM, CPMV и CTR за сегодня, вчера, этот и прошлый месяц, 30 дней или свой период до 92 дней; сравнение с прошлым периодом, график по дням и разбивка по площадкам и рекламным блокам с поиском. А виджет на главный экран показывает доход за сегодня.</p>
             <div class="tags">
-              <span class="tag">Android</span>
-              <span class="tag">Kotlin</span>
-              <span class="tag">Аналитика</span>
+              <span class="tag">OAuth РСЯ</span>
+              <span class="tag">Период до 92 дней</span>
+              <span class="tag">eCPM · CPMV · CTR</span>
+              <span class="tag">Виджет с доходом</span>
             </div>
           </article>
 
@@ -642,11 +674,12 @@
               </div>
               <span class="badge">Скоро в RuStore</span>
             </div>
-            <p>Карточки для подготовки к собеседованию QA: теория, тест-дизайн, API, SQL, логи и вопросы по автоматизации.</p>
+            <p>Подготовка к собеседованию на тестировщика: 4 раздела — ручное тестирование, Java, автоматизация на Java и инструменты, 67 подразделов и 514 страниц теории. 401 вопрос с ответами, 401 тестовое задание, 24 практических задания, 48 коротких ответов для собеседования и mock-интервью. Экзамен — 20 случайных вопросов за 30 минут с проходным баллом 70%, а аналитика показывает слабые темы и отправляет ошибки на повторение через 1, 3, 7, 14, 30 и 60 дней.</p>
             <div class="tags">
-              <span class="tag">QA</span>
-              <span class="tag">Образование</span>
-              <span class="tag">Android</span>
+              <span class="tag">67 подразделов</span>
+              <span class="tag">514 страниц теории</span>
+              <span class="tag">401 вопрос + 401 тест</span>
+              <span class="tag">Mock-собеседование</span>
             </div>
             <div class="card-actions">
               <a class="text-link" href="/qa-prep.html">Политика</a>
@@ -658,24 +691,24 @@
       <section class="section" id="approach" aria-labelledby="approach-title">
         <div class="section-head">
           <h2 id="approach-title">Основные принципы</h2>
-          <p class="section-intro">Три простых правила, которые влияют на всё — от хранения данных до рекламы.</p>
+          <p class="section-intro">Три правила, по которым устроены приложения — от хранения данных до рекламы.</p>
         </div>
 
         <div class="principles">
           <div class="principle">
             <span class="principle-num">01</span>
             <h3>Данные остаются на устройстве</h3>
-            <p>Записи, история и настройки хранятся локально. Облачная синхронизация — только по явному действию, если она вообще нужна.</p>
+            <p>В «Аптечке», «Кардиодневнике» и «Моих делах» записи, измерения и сроки хранятся локально, а перенести их можно резервной копией JSON. «Проводник. Мои файлы» работает с файлами прямо в памяти устройства и в локальной сети — без собственного сервера и облака.</p>
           </div>
           <div class="principle">
             <span class="principle-num">02</span>
-            <h3>Без лишних аккаунтов</h3>
-            <p>Чтобы начать пользоваться, не нужно регистрироваться и сообщать телефон или почту.</p>
+            <h3>Без обязательной регистрации</h3>
+            <p>«Аптечка», «Кардиодневник», «Мои дела», «Проводник» и QA full собес начинают работать сразу — без почты, телефона и аккаунта. «Вся РСЯ» до входа показывает демо-данные, а для реальной статистики подключает аккаунт РСЯ через OAuth.</p>
           </div>
           <div class="principle">
             <span class="principle-num">03</span>
-            <h3>Реклама — с согласия</h3>
-            <p>Персонализированная реклама включается только после явного выбора.</p>
+            <h3>Реклама — по согласию</h3>
+            <p>При первом запуске приложения спрашивают, можно ли персонализировать рекламу; по умолчанию она неперсонализированная. Выбор можно изменить в настройках в любой момент. В «Проводнике» имена, пути и содержимое файлов в рекламный SDK не передаются.</p>
           </div>
         </div>
       </section>
@@ -684,7 +717,7 @@
         <div class="contact">
           <div>
             <h2 id="contact-title">Есть идея или вопрос?</h2>
-            <p>Напишите на почту — отвечу, если это про приложения, отзывы или сотрудничество.</p>
+            <p>Нашли баг, хотите предложить функцию или обсудить сотрудничество? Напишите на почту — отвечу лично.</p>
           </div>
           <div class="contact-actions">
             <a class="button button-primary" href="mailto:softpuff@ya.ru">softpuff@ya.ru</a>
@@ -702,6 +735,7 @@
         <a href="/privacy.html">Аптечка</a>
         <a href="/kardio-privacy.html">Кардиодневник</a>
         <a href="/privacy/moi-dela.html">Мои дела</a>
+        <a href="/privacy/provodnik-moi-faily.html">Проводник</a>
         <a href="/qa-prep.html">QA full собес</a>
         <a href="/app-ads.txt">app-ads.txt</a>
       </div>
