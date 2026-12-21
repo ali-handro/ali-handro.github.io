@@ -302,6 +302,7 @@
 
     .app-top {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 14px;
@@ -344,6 +345,7 @@
 
     .badge {
       flex: 0 0 auto;
+      margin-left: auto;
       padding: 5px 9px;
       border-radius: 999px;
       color: var(--accent);
@@ -502,11 +504,6 @@
       .contact { align-items: flex-start; flex-direction: column; padding: 22px; }
       .contact-actions { width: 100%; }
       .contact-actions .button { flex: 1 1 auto; }
-    }
-
-    @media (max-width: 700px) {
-      .app-top { flex-wrap: wrap; }
-      .badge { margin-left: auto; }
     }
 
     @media (prefers-reduced-motion: reduce) {
