@@ -319,22 +319,11 @@
       flex: 0 0 auto;
       width: 54px;
       height: 54px;
-      display: grid;
-      place-items: center;
       border-radius: 17px;
-      color: #fff;
-      font-size: 21px;
-      font-weight: 800;
-      letter-spacing: -0.04em;
+      object-fit: cover;
+      background: var(--surface-solid);
       box-shadow: 0 12px 26px rgba(22, 36, 31, 0.16);
     }
-
-    .icon-aptechka { background: linear-gradient(135deg, #17a88c, #0d6968); }
-    .icon-kardio { background: linear-gradient(135deg, #e45d70, #b63c55); }
-    .icon-moi { background: linear-gradient(135deg, #7b6af4, #5741d6); }
-    .icon-rsya { background: linear-gradient(135deg, #2979ee, #1748ad); }
-    .icon-qa { background: linear-gradient(135deg, #ef9b32, #bd6810); }
-    .icon-provodnik { background: linear-gradient(135deg, #7b5cf6, #4f46e5 48%, #14b8a6); }
 
     .card h3 {
       margin: 0;
@@ -557,7 +546,7 @@
           <article class="card">
             <div class="app-top">
               <div class="app-title">
-                <span class="app-icon icon-aptechka" aria-hidden="true">А</span>
+                <img class="app-icon" src="/icons/aptechka.png" alt="" width="54" height="54" loading="lazy" decoding="async">
                 <h3>Аптечка</h3>
               </div>
               <span class="badge">В RuStore</span>
@@ -578,7 +567,7 @@
           <article class="card">
             <div class="app-top">
               <div class="app-title">
-                <span class="app-icon icon-kardio" aria-hidden="true">К</span>
+                <img class="app-icon" src="/icons/kardio.png" alt="" width="54" height="54" loading="lazy" decoding="async">
                 <h3>Кардиодневник</h3>
               </div>
               <span class="badge">В RuStore</span>
@@ -599,7 +588,7 @@
           <article class="card">
             <div class="app-top">
               <div class="app-title">
-                <span class="app-icon icon-moi" aria-hidden="true">М</span>
+                <img class="app-icon" src="/icons/moi-dela.png" alt="" width="54" height="54" loading="lazy" decoding="async">
                 <h3>Мои дела</h3>
               </div>
               <span class="badge">В RuStore</span>
@@ -629,7 +618,7 @@
           <article class="card upcoming">
             <div class="app-top">
               <div class="app-title">
-                <span class="app-icon icon-provodnik" aria-hidden="true">П</span>
+                <img class="app-icon" src="/icons/provodnik.png" alt="" width="54" height="54" loading="lazy" decoding="async">
                 <h3>Проводник. Мои файлы</h3>
               </div>
               <span class="badge">Скоро в RuStore</span>
@@ -649,7 +638,7 @@
           <article class="card upcoming">
             <div class="app-top">
               <div class="app-title">
-                <span class="app-icon icon-rsya" aria-hidden="true">Р</span>
+                <img class="app-icon" src="/icons/rsya.png" alt="" width="54" height="54" loading="lazy" decoding="async">
                 <h3>Вся РСЯ</h3>
               </div>
               <span class="badge">Скоро в RuStore</span>
@@ -666,7 +655,7 @@
           <article class="card upcoming">
             <div class="app-top">
               <div class="app-title">
-                <span class="app-icon icon-qa" aria-hidden="true">Q</span>
+                <img class="app-icon" src="/icons/qa.png" alt="" width="54" height="54" loading="lazy" decoding="async">
                 <h3>QA full собес</h3>
               </div>
               <span class="badge">Скоро в RuStore</span>
