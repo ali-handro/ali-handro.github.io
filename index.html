@@ -267,6 +267,10 @@
       gap: 18px;
     }
 
+    #projects .grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
     .card {
       position: relative;
       display: flex;
@@ -483,6 +487,7 @@
       .contact { align-items: flex-start; flex-direction: column; padding: 22px; }
       .contact-actions { width: 100%; }
       .contact-actions .button { flex: 1 1 auto; }
+      #projects .grid { grid-template-columns: 1fr; }
     }
 
     @media (prefers-reduced-motion: reduce) {
