@@ -261,6 +261,17 @@
       color: var(--muted);
     }
 
+    #apps .section-intro {
+      max-width: none;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 700px) {
+      #apps .section-intro {
+        white-space: normal;
+      }
+    }
+
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -646,7 +657,11 @@
               <span class="tag">3 попытки и серия</span>
               <span class="tag">Бонусные блицы</span>
             </div>
-          </article>
+          
+            <div class="card-actions">
+              <a class="text-link" href="/downloads/pazle-day.apk" download>??????? APK</a>
+              <a class="text-link" href="/privacy/pazle-dnya.html">????????</a>
+            </div></article>
 
           <article class="card upcoming">
             <div class="app-top">
@@ -737,6 +752,7 @@
         <a href="/privacy/moi-dela.html">Мои дела</a>
         <a href="/privacy/provodnik-moi-faily.html">Проводник</a>
         <a href="/privacy/vsya-rsya.html">Вся РСЯ</a>
+        <a href="/privacy/pazle-dnya.html">Пазл дня</a>
         <a href="/qa-prep.html">QA full собес</a>
         <a href="/app-ads.txt">app-ads.txt</a>
       </div>
