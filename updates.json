@@ -1,0 +1,12 @@
+{
+  "apps": {
+    "com.pazlednya.app": {
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "title": "Доступно обновление «Пазл дня»",
+      "changelog": "Проверьте новую версию на сайте разработчика.",
+      "downloadUrl": "https://ali-handro.github.io/",
+      "publishedAt": "2026-12-28"
+    }
+  }
+}
