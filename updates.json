@@ -1,10 +1,10 @@
 {
   "apps": {
     "com.pazlednya.app": {
-      "versionCode": 2,
-      "versionName": "1.0.1",
+      "versionCode": 3,
+      "versionName": "1.0.2",
       "title": "Доступно обновление «Пазл дня»",
-      "changelog": "Пульсирующая жёлтая кнопка «Смотреть рекламу и получить пазл», улучшения обновления.",
+      "changelog": "Все кнопки за просмотр рекламы теперь пульсируют жёлтым цветом с чёрным текстом.",
       "downloadUrl": "https://ali-handro.github.io/downloads/pazle-day.apk",
       "publishedAt": "2026-12-28"
     }
