@@ -1,10 +1,10 @@
 {
   "apps": {
     "com.pazlednya.app": {
-      "versionCode": 10,
-      "versionName": "1.0.9",
+      "versionCode": 11,
+      "versionName": "1.0.10",
       "title": "Доступно обновление «Пазл дня»",
-      "downloadUrl": "https://ali-handro.github.io/downloads/pazle-day-1.0.9-10.apk",
+      "downloadUrl": "https://ali-handro.github.io/downloads/pazle-day-1.0.10-11.apk",
       "publishedAt": "2026-12-28"
     }
   }
