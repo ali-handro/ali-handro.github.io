@@ -13,6 +13,13 @@
       "title": "Доступно обновление «Мои дела»",
       "downloadUrl": "https://ali-handro.github.io/downloads/moi-dela-0.9.3-15.apk",
       "publishedAt": "2026-12-30"
+    },
+    "ru.alihandro.adpulse": {
+      "versionCode": 8,
+      "versionName": "0.3.1",
+      "title": "???????? ?????????? ???? ????",
+      "downloadUrl": "https://ali-handro.github.io/downloads/vsya-rsya-0.3.1-8.apk",
+      "publishedAt": "2026-12-30"
     }
   }
 }
