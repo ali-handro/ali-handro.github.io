@@ -34,6 +34,13 @@
       "title": "Доступно обновление «Кардиодневник»",
       "downloadUrl": "https://ali-handro.github.io/downloads/kardio-1.0.8-9.apk",
       "publishedAt": "2026-12-30"
+    },
+    "ru.alihandro.qaprep": {
+      "versionCode": 3,
+      "versionName": "1.1.1",
+      "title": "Доступно обновление «QA full собес»",
+      "downloadUrl": "https://ali-handro.github.io/downloads/qa-1.1.1-3.apk",
+      "publishedAt": "2026-12-30"
     }
   }
 }
