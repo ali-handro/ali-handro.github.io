@@ -20,6 +20,13 @@
       "title": "???????? ?????????? ???? ????",
       "downloadUrl": "https://ali-handro.github.io/downloads/vsya-rsya-0.3.1-8.apk",
       "publishedAt": "2026-12-30"
+    },
+    "ru.aptechka.reminders": {
+      "versionCode": 13,
+      "versionName": "1.8.4",
+      "title": "Доступно обновление «Аптечка»",
+      "downloadUrl": "https://ali-handro.github.io/downloads/aptechka-1.8.4-13.apk",
+      "publishedAt": "2026-12-30"
     }
   }
 }
