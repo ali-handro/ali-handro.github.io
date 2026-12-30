@@ -41,6 +41,13 @@
       "title": "Доступно обновление «QA full собес»",
       "downloadUrl": "https://ali-handro.github.io/downloads/qa-1.1.1-3.apk",
       "publishedAt": "2026-12-30"
+    },
+    "ru.provodnik.myfiles": {
+      "versionCode": 47,
+      "versionName": "0.9.0-beta31",
+      "title": "Доступно обновление «Проводник. Мои файлы»",
+      "downloadUrl": "https://ali-handro.github.io/downloads/provodnik-0.9.0-beta31-47.apk",
+      "publishedAt": "2026-12-30"
     }
   }
 }
