@@ -27,6 +27,13 @@
       "title": "Доступно обновление «Аптечка»",
       "downloadUrl": "https://ali-handro.github.io/downloads/aptechka-1.8.4-13.apk",
       "publishedAt": "2026-12-30"
+    },
+    "ru.cardiodnevnik.app": {
+      "versionCode": 9,
+      "versionName": "1.0.8",
+      "title": "Доступно обновление «Кардиодневник»",
+      "downloadUrl": "https://ali-handro.github.io/downloads/kardio-1.0.8-9.apk",
+      "publishedAt": "2026-12-30"
     }
   }
 }
